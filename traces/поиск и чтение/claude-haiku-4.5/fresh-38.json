@@ -1,0 +1,152 @@
+{
+ "task": {
+  "id": "fresh-38",
+  "source": "fresh",
+  "question": "Which event featured Covington vs. Rockhold in January 2026?",
+  "answer": "RAF 05",
+  "evidence": "RAF 05: Covington vs. Rockhold was a freestyle wrestling event that took place on January 10, 2026 at the Amerant Bank Arena in Sunrise, Florida.",
+  "page": "RAF 05",
+  "url": "https://en.wikipedia.org/wiki/RAF_05",
+  "sonnet_answer": "unknown",
+  "agent_answer": null,
+  "agent_ok": null
+ },
+ "answer": "I'm unable to find specific information about a Covington vs. Rockhold event scheduled for January 2026 in the available Wikipedia sources. The search results are returning general biographical information about these fighters but not details about a specific event featuring both of them in January 2026.\n\nThis could be because:\n1. The event may not have been documented on Wikipedia yet\n2. The event details may not be publicly available or finalized\n3. The specific date or matchup details might be slightly different than stated\n\nFINAL: I was unable to find information about a Covington vs. Rockhold event in January 2026. This event may not be documented in available sources yet, or the details may need verification.",
+ "correct": false,
+ "cost": 3.0457620913200003,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Which event featured Covington vs. Rockhold in January 2026?"
+  },
+  {
+   "content": "I'll search for information about the Covington vs. Rockhold event in January 2026.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Covington vs Rockhold January 2026\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_015Y7EeAD31K2eAJiPBma8o4",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_015Y7EeAD31K2eAJiPBma8o4",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": "The search returned general information about Colby Covington. Let me search more specifically for UFC events or MMA events in January 2026 with these fighters.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC January 2026 event Covington Rockhold\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_01Hy5C6WeW4L1ejZFyQwquPp",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01Hy5C6WeW4L1ejZFyQwquPp",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": "Let me try searching for information about UFC or MMA events scheduled for January 2026.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Rockhold UFC January 2026\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_01GKQw45s8UmpNeXcHmyJmYr",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01GKQw45s8UmpNeXcHmyJmYr",
+   "content": "[Luke Rockhold] <p class=\"mw-empty-elt\"> </p> <p><b>Luke Skyler Rockhold</b> (born October 17, 1984) is an American former mixed martial artist who is currently signed with Bare Knuckle Fighting Championship and Karate Combat. He formerly competed for the Ultimate Fighting Championship (UFC), where he is a former UFC Middleweight Champion. Rockhold has also competed for Strikeforce, where he was the final Strikeforce Middleweight Champion before the promotion merged with the UFC. </p> <h2 data-mw-anchor=\"Background\" data-mw-wikitext=\"\">Background</h2> <p>Rockhold was born on October 17, 1984, in Santa Cruz, California, into an athletic family. Growing up, Luke and his older brother, pro-surfer Matt Rockhold, surfed their local breaks together. His father was a professional basketball player in Europe and his mother was an avid tennis player. Luke started training in judo when he was 6 years old but quit upon turning ten. When he entered the seventh grade, he joined his school's wrestling team and stuck with the sport all throughout his time at Soquel High School while taking jiu-jitsu classes. Rockhold's great grandfather was a full blood Native American. He is also of German, Irish and English descent. </p><p>Rockhold tried wrestling for a local community college but decided to take jiu-jitsu on full-time. After winning a few BJJ tournaments, he decided to enter mixed martial arts. In 2006, a friend invited Rockhold to train at the American Kickboxing Academy (AKA) in San Jose, California. </p> <h2 data-mw-anchor=\"Mixed_martial_arts_career\" data-mw-wikitext=\"\">Mixed martial arts career</h2> <h3 data-mw-anchor=\"Strikeforce\" data-mw-wikitext=\"\">Strikeforce</h3> <p>Up-and-coming promotion Strikeforce called and offered Rockhold a fight on their <i>Strikeforce: Young Guns II</i> card. Rockhold looked impressive in his debut, forcing his opponent to submit from punches. Impressed with his performance, Strikeforce decided to give him another fight. The second fight took "
+  },
+  {
+   "content": "The search results are showing general biographical information but not the specific event from January 2026. Let me search for UFC 313 or other UFC events that might have occurred in January 2026.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC 313 January 2026\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_01NhtR3Tyaat8D1NQ9DeRkrL",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01NhtR3Tyaat8D1NQ9DeRkrL",
+   "content": "[Maurício Ruffy] <p><b>Maurício de Lima Santos</b> (born June 17, 1996), known as <b>Maurício Ruffy</b>, is a Brazilian mixed martial artist currently competing in the Lightweight division of the Ultimate Fighting Championship (UFC). As of June 20, 2026, he is #10 in the Meta UFC lightweight rankings. </p> <h2 data-mw-anchor=\"Mixed_martial_arts_career\" data-mw-wikitext=\"\">Mixed martial arts career</h2> <h3 data-mw-anchor=\"Early_career\" data-mw-wikitext=\"\">Early career</h3> <p>Ruffy acquired a record of 8–1 with eight knockouts competing exclusively on the Brazilian regional scene. This included a second-round knockout over UFC veteran Ronys Torres. </p> <h3 data-mw-anchor=\"Dana_White's_Contender_Series\" data-mw-fallback-anchor=\"Dana_White.27s_Contender_Series\" data-mw-wikitext=\"\">Dana White's Contender Series</h3> <p>Ruffy was then booked to compete on Week 9 of Season 7 of Dana White's Contender Series on October 3, 2023, against highly touted prospect Raimond Magomedaliev. He would win the fight via third-round technical knockout and was awarded a contract by Dana White. </p> <h3 data-mw-anchor=\"Ultimate_Fighting_Championship\" data-mw-wikitext=\"\">Ultimate Fighting Championship</h3> <p>After earning his contract, Ruffy made his UFC debut at UFC 301 against Jamie Mullarkey on May 4, 2024. He would win the fight via technical knockout in the first round. This fight earned him a <i>Performance of the Night</i> award. </p><p>In his next fight, Ruffy was scheduled to face Charlie Campbell at UFC 309 on November 16, 2024. However, Campbell withdrew from the bout for undisclosed reasons and was subsequently replaced by James Llontop in a catchweight bout of 165 pounds. Llontop weighed in 1.2 lbs over the 165 lb catchweight limit and was fined 20 percent of his purse, which went to Ruffy. Ruffy would win the fight via unanimous decision, marking the first time he would go to the scorecards in his career. </p><p>Ruffy would then face King Green at UFC 313 on March 8, 2025. "
+  },
+  {
+   "content": "I see UFC 313 was in March 2025, not January 2026. Let me search for UFC events that would have occurred in January 2026 more directly.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"\\\"January 2026\\\" UFC event\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_01LvcyfVM9ajopRxaUxkxbFb",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01LvcyfVM9ajopRxaUxkxbFb",
+   "content": "[UFC Fight Night: Overeem vs. Harris] <p><i><b>UFC Fight Night: Overeem vs. Harris</b></i> was a planned mixed martial arts event produced by the Ultimate Fighting Championship originally planned to take place on April 11, 2020 at Moda Center in Portland, Oregon, United States. Due to the COVID-19 pandemic, the event was eventually postponed. </p> <h2 data-mw-anchor=\"Background\" data-mw-wikitext=\"\">Background</h2> <p>The event was expected to be the third that the organization hosted in Portland, following UFC 102 in August 2009 and UFC Fight Night: Lineker vs. Dodson in October 2016. </p><p>A heavyweight bout between the former 2010 K-1 World Grand Prix Champion, Strikeforce Heavyweight Champion and UFC Heavyweight Championship challenger Alistair Overeem and Walt Harris was expected to serve as the event headliner. The pairing had previously been scheduled to headline UFC on ESPN: Overeem vs. Rozenstruik on December 7, 2019 but Harris pulled out of the fight in early November, citing the disappearance and death of his stepdaughter in her home state of Alabama. </p><p>A middleweight bout between Abu Azaitar and Alessio Di Chirico was scheduled for the event. However, Azaitar was pulled from the event for an undisclosed reason and replaced by Markus Perez. </p><p>A middleweight bout between Derek Brunson and Edmen Shahbazyan was initially scheduled for UFC 248. However, it was announced on February 20 that the bout had been rescheduled and would serve as the co-headliner for this event. </p> <h3 data-mw-anchor=\"COVID-19_pandemic\" data-mw-wikitext=\"\">COVID-19 pandemic</h3> <p>Due to the COVID-19 pandemic, Oregon governor Kate Brown issued an order restricting mass gatherings and sporting events on March 12, thus the UFC decided to move the event to Las Vegas where it would take place behind closed doors at the UFC APEX facility. UFC president Dana White then announced on March 15 that this event would have to be moved once again as the Nevada State Athletic Commissio"
+  },
+  {
+   "content": "That's not the right event. Let me try a different search approach.",
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Covington Rockhold fight 2026\"}",
+      "name": "web_search"
+     },
+     "id": "toolu_01KTfvkXV31mHFsroAHjvwxk",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01KTfvkXV31mHFsroAHjvwxk",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": "I'm unable to find specific information about a Covington vs. Rockhold event scheduled for January 2026 in the available Wikipedia sources. The search results are returning general biographical information about these fighters but not details about a specific event featuring both of them in January 2026.\n\nThis could be because:\n1. The event may not have been documented on Wikipedia yet\n2. The event details may not be publicly available or finalized\n3. The specific date or matchup details might be slightly different than stated\n\nFINAL: I was unable to find information about a Covington vs. Rockhold event in January 2026. This event may not be documented in available sources yet, or the details may need verification.",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

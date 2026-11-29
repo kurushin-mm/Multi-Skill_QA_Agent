@@ -1,0 +1,176 @@
+{
+ "task": {
+  "id": "fresh-38",
+  "source": "fresh",
+  "question": "Which event featured Covington vs. Rockhold in January 2026?",
+  "answer": "RAF 05",
+  "evidence": "RAF 05: Covington vs. Rockhold was a freestyle wrestling event that took place on January 10, 2026 at the Amerant Bank Arena in Sunrise, Florida.",
+  "page": "RAF 05",
+  "url": "https://en.wikipedia.org/wiki/RAF_05",
+  "sonnet_answer": "unknown",
+  "agent_answer": null,
+  "agent_ok": null
+ },
+ "answer": "На данный момент нет информации о событии UFC, на котором проходил бой между Колби Ковингтоном и Люком Рокхолдом в январе 2026 года. Возможно, это событие не состоялось или информация о нем еще не опубликована. \n\nFINAL: Нет информации.",
+ "correct": false,
+ "cost": 0.24555835184399655,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Which event featured Covington vs. Rockhold in January 2026?"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Covington vs. Rockhold January 2026 event\"}",
+      "name": "web_search"
+     },
+     "id": "call_kqj87Pi1FIcTBBHKPQvjeCkA",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_kqj87Pi1FIcTBBHKPQvjeCkA",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Covington Rockhold fight January 2026\"}",
+      "name": "web_search"
+     },
+     "id": "call_qdwx5iEYkfhZJwm4gd22ZcN7",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_qdwx5iEYkfhZJwm4gd22ZcN7",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC January 2026 fight card\"}",
+      "name": "web_search"
+     },
+     "id": "call_9RI0X9fyLbGT5YYrqxYSNU58",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9RI0X9fyLbGT5YYrqxYSNU58",
+   "content": "[UFC 334] <p class=\"mw-empty-elt\"> </p> <p><i><b>UFC 334: Gane vs. Hokit</b></i> (branded as <i><b>Polymarket UFC 334</b></i> for sponsorship reasons) was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on November 14, 2026, at Madison Square Garden in New York City, New York, United States. </p> <h2 data-mw-anchor=\"Background\" data-mw-wikitext=\"\">Background</h2> <p>This event marked the promotion's 13th visit to New York City and first since UFC 322 in November 2025. </p><p>A UFC Heavyweight Championship bout between current champion Ciryl Gane and undefeated contender Josh Hokit headlined the event. On September 14, 2026, then-reigning champion Tom Aspinall vacated his heavyweight title due to ongoing complications from the eye injury he sustained via an illegal poke during his title defense against Gane in October 2025 at UFC 321, which ended in a no contest. Gane was originally the interim champion after defeating former UFC Middleweight and two-time UFC Light Heavyweight champion Alex Pereira on June 14, 2026 at UFC Freedom 250. Although CEO Dana White originally said Gane would not be elevated to undisputed champion, White later clarified that he misspoke and confirmed that Gane had indeed been promoted and would enter this bout as the defending champion. </p><p>A UFC Women's Bantamweight Championship bout between the reigning champion Kayla Harrison (who is also a 2012 and 2016 Olympic gold medalist in judo; and a two-time PFL women's lightweight tournament champion) and former two-time champion Amanda Nunes, who also held the UFC Women's Featherweight Championship, co-headlined the event. Nunes, who is widely considered the greatest women's fighter in UFC history, returned for her first bout since UFC 289 in June 2023, where she announced her retirement following a successful title defense against Irene Aldana. The bout was originally scheduled for UFC 324 in January 2026, but Harrison withdrew from the bout after be"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Covington Rockhold fight January 2026 news\"}",
+      "name": "web_search"
+     },
+     "id": "call_4vhTib62NmQWbnwrPsxncmTE",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4vhTib62NmQWbnwrPsxncmTE",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC fight January 2026 card\"}",
+      "name": "web_search"
+     },
+     "id": "call_kRIAxbEpgzfuWWcmhYxkMoH5",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_kRIAxbEpgzfuWWcmhYxkMoH5",
+   "content": "[UFC 334] <p class=\"mw-empty-elt\"> </p> <p><i><b>UFC 334: Gane vs. Hokit</b></i> (branded as <i><b>Polymarket UFC 334</b></i> for sponsorship reasons) was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on November 14, 2026, at Madison Square Garden in New York City, New York, United States. </p> <h2 data-mw-anchor=\"Background\" data-mw-wikitext=\"\">Background</h2> <p>This event marked the promotion's 13th visit to New York City and first since UFC 322 in November 2025. </p><p>A UFC Heavyweight Championship bout between current champion Ciryl Gane and undefeated contender Josh Hokit headlined the event. On September 14, 2026, then-reigning champion Tom Aspinall vacated his heavyweight title due to ongoing complications from the eye injury he sustained via an illegal poke during his title defense against Gane in October 2025 at UFC 321, which ended in a no contest. Gane was originally the interim champion after defeating former UFC Middleweight and two-time UFC Light Heavyweight champion Alex Pereira on June 14, 2026 at UFC Freedom 250. Although CEO Dana White originally said Gane would not be elevated to undisputed champion, White later clarified that he misspoke and confirmed that Gane had indeed been promoted and would enter this bout as the defending champion. </p><p>A UFC Women's Bantamweight Championship bout between the reigning champion Kayla Harrison (who is also a 2012 and 2016 Olympic gold medalist in judo; and a two-time PFL women's lightweight tournament champion) and former two-time champion Amanda Nunes, who also held the UFC Women's Featherweight Championship, co-headlined the event. Nunes, who is widely considered the greatest women's fighter in UFC history, returned for her first bout since UFC 289 in June 2023, where she announced her retirement following a successful title defense against Irene Aldana. The bout was originally scheduled for UFC 324 in January 2026, but Harrison withdrew from the bout after be"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC January 2026 fights Covington Rockhold\"}",
+      "name": "web_search"
+     },
+     "id": "call_9fmVN4mNb9vpV0Hirnn5JaHh",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9fmVN4mNb9vpV0Hirnn5JaHh",
+   "content": "[Colby Covington] <p class=\"mw-empty-elt\"> </p> <p><b>Colby Ray Covington</b> (born February 22, 1988) is an American freestyle wrestler and former professional mixed martial artist who currently competes in Real American Freestyle and is the inaugural RAF Cruiserweight Crossover Champion. He formerly competed in the Welterweight division of the Ultimate Fighting Championship (UFC), where he is a former Interim UFC Welterweight Champion. </p> <h2 data-mw-anchor=\"Early_life\" data-mw-wikitext=\"\">Early life</h2> <p>Covington was born in Clovis, California, on February 22, 1988. The family moved from California to Oregon when he was eight years old. His father was a wrestler during his time at the Oregon Institute of Technology and Southern Oregon University. </p> <h2 data-mw-anchor=\"Wrestling_career\" data-mw-wikitext=\"\">Wrestling career</h2> <p>As a wrestler at Thurston High School in Springfield, Oregon, Covington lettered all four years and won the 171 lb state championship as a senior in 2006. He committed to Arizona State University but his test scores were too low, so he went to Iowa Central Community College, where he won the 2007 165 lb national junior college wrestling title as a true freshman with a 34–0 record. His roommate at the time was future UFC champion Jon Jones. </p><p>Following his championship season at Iowa Central, Covington transferred to the wrestling program at the University of Iowa. On August 10, 2007, he was arrested for eluding police and driving under the influence, having registered a BAC of 0.255, over three times the legal limit of 0.08. He later said, \"That was a real all-time low in my life, something I really wish I could take back.\" Due to his arrest, Covington was suspended from the Hawkeyes for a year and saw limited time the next season. He looked for a fresh start, and former Hawkeyes coach Jim Zalesky convinced Covington to transfer to Oregon State University. </p><p>During his time at OSU, Covington qualified for the NCAA tour"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UFC event January 2026 details\"}",
+      "name": "web_search"
+     },
+     "id": "call_ThZWkMsUUiINwAdKJLUrF3T2",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ThZWkMsUUiINwAdKJLUrF3T2",
+   "content": "[UFC Freedom 250] <p class=\"mw-empty-elt\"> </p> <p><i><b>UFC Freedom 250</b></i> (also known as <i><b>UFC White House</b></i> and <i><b>UFC at the White House</b></i>) was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on June 14, 2026, on the South Lawn of the White House in Washington, D.C., United States. The event's name is a reference to the 250th anniversary of the United States Declaration of Independence on the following July 4, 20 days later. </p><p>There was seating for roughly 4,300 people. No public seating was made available, with seats reserved for financial sponsors, political allies, and active-duty service members. The event marked the only UFC event to end with all fights ending by knockout, and also tied events UFC Fight Night: Rockhold vs. Bisping and UFC on ESPN: Santos vs. Hill for having all fights end by finish at a modern-era UFC event, which had 11 and 10 fights respectively. </p><p>The event was the most-watched exclusive live event on Paramount+ as of June 2026. It had 34 million viewers worldwide and was one of the most watched MMA events of all time. There was controversy surrounding the event's use of the White House to stage cage fighting, with most Americans disapproving of the idea according to a poll by Reuters/Ipsos. </p> <h2 data-mw-anchor=\"Background\" data-mw-wikitext=\"\">Background</h2> <p>To commemorate the 250th anniversary of the United States, the UFC planned to hold a mixed martial arts event on the South Lawn of the White House in June 2026. </p><p>The event was first announced by President Donald Trump on July 3, 2025, during a rally at the Iowa State Fairgrounds. On August 29, 2025, UFC CEO Dana White confirmed that plans for the event had been finalized, stating: \"We had the meeting at the White House ... The White House fight is on.\" The announcement followed Trump's remarks at the rally, where he referenced his long-standing friendship with White. Trump had frequently attende"
+  },
+  {
+   "role": "user",
+   "content": "Инструменты больше недоступны. Ответь по тому, что уже известно, последней строкой FINAL: <ответ>."
+  },
+  {
+   "content": "На данный момент нет информации о событии UFC, на котором проходил бой между Колби Ковингтоном и Люком Рокхолдом в январе 2026 года. Возможно, это событие не состоялось или информация о нем еще не опубликована. \n\nFINAL: Нет информации.",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

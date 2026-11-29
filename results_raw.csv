@@ -119,3 +119,83 @@ config,model,id,source,correct,steps,tool_calls,cost,seconds,answer,gold
 поиск,gpt-4o-mini,fresh-37,fresh,False,2,1,0.020070135774002296,24.3,2026 CONCACAF Under-20 Championship,2026 CONCACAF U-20 Championship
 поиск,gpt-4o-mini,fresh-38,fresh,False,4,3,0.05765952675599806,38.4,UFC 324,RAF 05
 поиск,gpt-4o-mini,fresh-39,fresh,False,4,3,0.06619454852399898,43.3,Information not available.,South Korea
+поиск и чтение,gpt-4o-mini,fresh-0,fresh,True,2,1,0.023423180040001768,15.2,Ryu Hae-ran,Ryu Hae-ran
+поиск и чтение,gpt-4o-mini,fresh-1,fresh,False,3,2,0.040862218877997236,25.7,Information not available.,Stewart Cink
+поиск и чтение,gpt-4o-mini,fresh-2,fresh,True,2,1,0.020150352144000294,20.7,Aaron Rai,Aaron Rai
+поиск и чтение,gpt-4o-mini,fresh-3,fresh,True,2,1,0.019797400116001285,17.1,Ryan Fox,Ryan Fox
+поиск и чтение,gpt-4o-mini,fresh-4,fresh,True,2,1,0.022572886518002377,21.5,Shiho Kuwaki,Shiho Kuwaki
+поиск и чтение,gpt-4o-mini,fresh-5,fresh,False,9,7,0.24511716180900223,91.3,нет данных.,Stewart Cink
+поиск и чтение,gpt-4o-mini,fresh-6,fresh,False,5,4,0.07456111591499948,41.0,Unknown,Zach Johnson
+поиск и чтение,gpt-4o-mini,fresh-7,fresh,False,3,2,0.037236438954000306,23.2,Not yet held.,Padania
+поиск и чтение,gpt-4o-mini,fresh-8,fresh,True,2,1,0.021883025736002537,17.6,Wyndham Clark,Wyndham Clark
+поиск и чтение,gpt-4o-mini,fresh-9,fresh,True,2,1,0.021497987160000065,17.1,Nelly Korda,Nelly Korda
+поиск и чтение,gpt-4o-mini,fresh-10,fresh,True,4,3,0.0670608853200001,39.3,Ryu Hae-ran,Ryu Hae-ran
+поиск и чтение,gpt-4o-mini,fresh-11,fresh,False,9,7,0.22642674759900316,101.4,информация недоступна.,Hans Niemann
+поиск и чтение,gpt-4o-mini,fresh-12,fresh,True,2,1,0.019460491362000454,26.5,Rory McIlroy,Rory McIlroy
+поиск и чтение,gpt-4o-mini,fresh-13,fresh,True,4,3,0.057892154228998294,35.7,Jerry Kelly,Jerry Kelly
+поиск и чтение,gpt-4o-mini,fresh-14,fresh,True,2,1,0.021321511145998784,16.5,Alireza Firouzja,Alireza Firouzja
+поиск и чтение,gpt-4o-mini,fresh-15,fresh,True,4,3,0.06111685230300168,39.6,Pádraig Harrington,Pádraig Harrington
+поиск и чтение,gpt-4o-mini,fresh-16,fresh,False,8,7,0.19155669156000243,78.1,Unknown,Dina Levačić
+поиск и чтение,gpt-4o-mini,fresh-17,fresh,True,2,1,0.020230568513998293,14.2,Kimi Antonelli,Kimi Antonelli
+поиск и чтение,gpt-4o-mini,fresh-18,fresh,False,3,2,0.0449853402959981,26.9,Information not found.,Frederik Svane
+поиск и чтение,gpt-4o-mini,fresh-19,fresh,True,3,2,0.04488908065199837,31.1,Montreal Carabins,Montreal Carabins
+поиск и чтение,gpt-4o-mini,fresh-20,fresh,True,3,2,0.03949854058799929,29.9,Atlanta Braves and Milwaukee Brewers,Atlanta Braves
+поиск и чтение,gpt-4o-mini,fresh-21,fresh,False,9,7,0.22166991685799786,83.8,Неизвестно.,Lokomotiv Yaroslavl
+поиск и чтение,gpt-4o-mini,fresh-22,fresh,True,3,2,0.03868033361399981,33.2,Montreal Victoire,Montreal Victoire
+поиск и чтение,gpt-4o-mini,fresh-23,fresh,True,2,1,0.018866890224000343,15.5,UQTR Patriotes,UQTR Patriotes
+поиск и чтение,gpt-4o-mini,fresh-24,fresh,True,5,4,0.07314930780300344,43.7,Wisconsin Badgers,Wisconsin Badgers
+поиск и чтение,gpt-4o-mini,fresh-25,fresh,False,9,7,0.24375348351900072,89.3,Хантингтон,Kitchener Rangers
+поиск и чтение,gpt-4o-mini,fresh-26,fresh,True,2,1,0.01930005862199735,21.7,Everett Silvertips,Everett Silvertips
+поиск и чтение,gpt-4o-mini,fresh-27,fresh,True,4,3,0.05987349856799895,31.6,Vincent Keymer,Vincent Keymer
+поиск и чтение,gpt-4o-mini,fresh-28,fresh,False,3,2,0.036979746569997474,24.1,Not determined yet.,Navegantes del Magallanes
+поиск и чтение,gpt-4o-mini,fresh-29,fresh,True,2,1,0.019749270293999643,39.3,Nelly Korda,Nelly Korda
+поиск и чтение,gpt-4o-mini,fresh-30,fresh,False,4,3,0.06056335934999879,34.4,Information not found.,Venezuela
+поиск и чтение,gpt-4o-mini,fresh-31,fresh,False,3,2,0.04079804578200097,28.2,Not determined yet.,Kane County Cougars
+поиск и чтение,gpt-4o-mini,fresh-32,fresh,True,2,1,0.019267972074000994,17.4,Toronto Marlies,Toronto Marlies
+поиск и чтение,gpt-4o-mini,fresh-33,fresh,False,3,2,0.04986249559199862,27.0,Not available,Chicoutimi Saguenéens
+поиск и чтение,gpt-4o-mini,fresh-34,fresh,True,3,2,0.04391044093799934,35.8,Florida Everblades,Florida Everblades
+поиск и чтение,gpt-4o-mini,fresh-35,fresh,True,3,2,0.04752017758799809,23.8,Evansville Thunderbolts,Evansville Thunderbolts
+поиск и чтение,gpt-4o-mini,fresh-36,fresh,True,3,2,0.04107078144000198,24.2,Kitchener Rangers,Kitchener Rangers
+поиск и чтение,gpt-4o-mini,fresh-37,fresh,False,3,2,0.04161625275600045,24.2,2026 FIFA World Cup,2026 CONCACAF U-20 Championship
+поиск и чтение,gpt-4o-mini,fresh-38,fresh,False,9,7,0.24555835184399655,79.9,Нет информации.,RAF 05
+поиск и чтение,gpt-4o-mini,fresh-39,fresh,False,9,7,0.24972960308400616,91.7,Неизвестно.,South Korea
+поиск и чтение,claude-haiku-4.5,fresh-0,fresh,True,2,1,0.5081439651599986,4.7,Ryu Hae-ran won the 2026 Evian Championship in a playoff aga,Ryu Hae-ran
+поиск и чтение,claude-haiku-4.5,fresh-1,fresh,False,7,6,3.073142612279998,21.3,I cannot find information about who won the Senior PGA Champ,Stewart Cink
+поиск и чтение,claude-haiku-4.5,fresh-2,fresh,False,1,0,0.2265310288800002,2.1,I don't have access to current information about events in 2,Aaron Rai
+поиск и чтение,claude-haiku-4.5,fresh-3,fresh,True,3,2,0.875107119119999,8.6,Ryan Fox,Ryan Fox
+поиск и чтение,claude-haiku-4.5,fresh-4,fresh,True,3,2,0.9141457525199996,8.6,Shiho Kuwaki won the 2026 Women's British Open at Lytham St.,Shiho Kuwaki
+поиск и чтение,claude-haiku-4.5,fresh-5,fresh,False,9,7,4.333181352239983,27.1,Информация о победителе Regions Tradition в мае 2026 года не,Stewart Cink
+поиск и чтение,claude-haiku-4.5,fresh-6,fresh,False,3,2,0.8743584329999976,7.9,I cannot find information about the 2026 Kaulig Companies Ch,Zach Johnson
+поиск и чтение,claude-haiku-4.5,fresh-7,fresh,False,4,3,1.2110532766799977,10.4,The specific winner of the 2026 CONIFA European Football Cup,Padania
+поиск и чтение,claude-haiku-4.5,fresh-8,fresh,True,2,1,0.520871629200002,4.8,Wyndham Clark,Wyndham Clark
+поиск и чтение,claude-haiku-4.5,fresh-9,fresh,True,2,1,0.49766235948000315,4.4,Nelly Korda won the 2026 U.S. Women's Open in California,Nelly Korda
+поиск и чтение,claude-haiku-4.5,fresh-10,fresh,True,2,1,0.49915973171999894,4.5,"Ryu Hae-ran won the 2026 Women's PGA Championship, defeating",Ryu Hae-ran
+поиск и чтение,claude-haiku-4.5,fresh-11,fresh,True,3,2,0.8889043347599994,7.0,Hans Niemann won the GCT Super Rapid and Blitz Poland in May,Hans Niemann
+поиск и чтение,claude-haiku-4.5,fresh-12,fresh,False,1,0,0.24867074699999847,2.2,"Турнир еще не произошел, так как это будущее событие.",Rory McIlroy
+поиск и чтение,claude-haiku-4.5,fresh-13,fresh,False,9,7,4.253820623519999,24.1,Cameron Percy,Jerry Kelly
+поиск и чтение,claude-haiku-4.5,fresh-14,fresh,True,2,1,0.4746670000799966,4.9,Alireza Firouzja won the Total Chess World Championship Tour,Alireza Firouzja
+поиск и чтение,claude-haiku-4.5,fresh-15,fresh,False,4,3,1.4148028564800015,11.9,I cannot find information about a U.S. Senior Open in July 2,Pádraig Harrington
+поиск и чтение,claude-haiku-4.5,fresh-16,fresh,False,3,2,0.8998137610799972,10.0,I cannot find information about this event in available sour,Dina Levačić
+поиск и чтение,claude-haiku-4.5,fresh-17,fresh,True,2,1,0.47306267268000113,4.4,Kimi Antonelli,Kimi Antonelli
+поиск и чтение,claude-haiku-4.5,fresh-18,fresh,False,6,5,2.4079884722399996,16.0,No information available about this event,Frederik Svane
+поиск и чтение,claude-haiku-4.5,fresh-19,fresh,False,4,3,1.294157435999999,12.0,"I'm not finding results specifically about a ""Golden Path Tr",Montreal Carabins
+поиск и чтение,claude-haiku-4.5,fresh-20,fresh,True,4,3,1.2571509506399963,10.8,The Atlanta Braves won the MLB Little League Classic in Augu,Atlanta Braves
+поиск и чтение,claude-haiku-4.5,fresh-21,fresh,False,6,5,2.406063279359998,17.6,I cannot find information about the Gagarin Cup winner in Ma,Lokomotiv Yaroslavl
+поиск и чтение,claude-haiku-4.5,fresh-22,fresh,True,7,6,2.94960940248,21.5,Montreal Victoire,Montreal Victoire
+поиск и чтение,claude-haiku-4.5,fresh-23,fresh,True,3,2,0.8316833241599966,7.9,UQTR Patriotes,UQTR Patriotes
+поиск и чтение,claude-haiku-4.5,fresh-24,fresh,True,9,7,4.465057064519989,29.3,Wisconsin Badgers,Wisconsin Badgers
+поиск и чтение,claude-haiku-4.5,fresh-25,fresh,True,4,3,1.283782785480014,11.9,Kitchener Rangers,Kitchener Rangers
+поиск и чтение,claude-haiku-4.5,fresh-26,fresh,True,3,2,0.8746792984799896,8.7,Everett Silvertips,Everett Silvertips
+поиск и чтение,claude-haiku-4.5,fresh-27,fresh,True,2,1,0.5296419523200058,5.0,Vincent Keymer won the GCT Super Chess Classic Romania in Ma,Vincent Keymer
+поиск и чтение,claude-haiku-4.5,fresh-28,fresh,False,4,3,1.2687021079199923,11.1,I cannot determine which team won the 2026 Serie de las Amér,Navegantes del Magallanes
+поиск и чтение,claude-haiku-4.5,fresh-29,fresh,False,2,1,0.503544893280008,4.9,Nelly Kord выиграла турнир Chevron Championship 2026 года в ,Nelly Korda
+поиск и чтение,claude-haiku-4.5,fresh-30,fresh,False,3,2,0.8981024785199878,8.7,I cannot find information about this event. October 2026 app,Venezuela
+поиск и чтение,claude-haiku-4.5,fresh-31,fresh,False,4,3,1.2066681151199958,10.6,The championship game winner information is not available in,Kane County Cougars
+поиск и чтение,claude-haiku-4.5,fresh-32,fresh,True,2,1,0.47263485204000233,4.4,Toronto Marlies,Toronto Marlies
+поиск и чтение,claude-haiku-4.5,fresh-33,fresh,False,9,7,3.925254372000012,28.9,Информация о победителе Gilles-Courteau Trophy в май 2026 го,Chicoutimi Saguenéens
+поиск и чтение,claude-haiku-4.5,fresh-34,fresh,True,9,7,4.288046274720003,30.3,Florida Everblades,Florida Everblades
+поиск и чтение,claude-haiku-4.5,fresh-35,fresh,False,1,0,0.24717337475999557,2.2,"Я не могу предоставить эту информацию, так как 9 мая 2026 го",Evansville Thunderbolts
+поиск и чтение,claude-haiku-4.5,fresh-36,fresh,True,3,2,0.8555343248400078,9.3,Kitchener Rangers,Kitchener Rangers
+поиск и чтение,claude-haiku-4.5,fresh-37,fresh,False,2,1,0.6010879992000042,10.1,2026 CONCACAF Under-20 Championship,2026 CONCACAF U-20 Championship
+поиск и чтение,claude-haiku-4.5,fresh-38,fresh,False,7,6,3.0457620913200003,22.8,I was unable to find information about a Covington vs. Rockh,RAF 05
+поиск и чтение,claude-haiku-4.5,fresh-39,fresh,False,9,7,3.933917739960009,28.1,Информация о победителе U-18 Asian Baseball Championship в с,South Korea
