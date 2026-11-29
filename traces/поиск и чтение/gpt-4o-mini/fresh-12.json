@@ -1,0 +1,52 @@
+{
+ "task": {
+  "id": "fresh-12",
+  "source": "fresh",
+  "question": "Who won the 2026 Masters Tournament in Augusta, Georgia?",
+  "answer": "Rory McIlroy",
+  "evidence": "April 9–12: 2026 Masters Tournament at Augusta National Golf Club in Augusta, Georgia – Rory McIlroy",
+  "page": "2026 in sports",
+  "url": "https://en.wikipedia.org/wiki/2026_in_sports",
+  "sonnet_answer": "unknown",
+  "agent_answer": "Rory McIlroy.",
+  "agent_ok": true
+ },
+ "answer": "Rory McIlroy won the 2026 Masters Tournament in Augusta, Georgia, for the second consecutive year. \n\nFINAL: Rory McIlroy",
+ "correct": true,
+ "cost": 0.019460491362000454,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Who won the 2026 Masters Tournament in Augusta, Georgia?"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"2026 Masters Tournament winner\"}",
+      "name": "web_search"
+     },
+     "id": "call_SZzUAAW1vuMLVg6Iraye596Z",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_SZzUAAW1vuMLVg6Iraye596Z",
+   "content": "[2026 Masters Tournament] <p class=\"mw-empty-elt\"> </p> <p>The <b>2026<span> </span>Masters Tournament</b> was the 90th<span> </span>edition of the Masters Tournament and the first of the four men's major golf championships held in 2026. The tournament was played April<span> </span>9–12 at Augusta National Golf Club in Augusta, Georgia, United States. </p><p>Rory McIlroy won the tournament for the second consecutive year, one stroke ahead of runner-up Scottie Scheffler. He joined Jack Nicklaus, Nick Faldo and Tiger Woods as the only players to win two years consecutively. </p> <h2 data-mw-anchor=\"Course\" data-mw-wikitext=\"\">Course</h2> <p>The 17th<span> </span>hole (Nandina) was lengthened by 10 yards (9 m) for the 2026 tournament, making the hole's total length 450 yards (410 m). </p><p>A new three-story Player Services Building was in use for the first time at this tournament. </p> <h2 data-mw-anchor=\"Field\" data-mw-wikitext=\"\">Field</h2> <p>The field included 91 players, including six amateurs. </p><p>Going into the tournament, Scottie Scheffler was the betting favorite to win. Scheffler and Rory McIlroy were returning to play after three-week breaks. Twenty-two golfers made their Masters debut, including Jacob Bridgeman, Ben Griffin, Chris Gotterup and Kristoffer Reitan, all but Reitan were ranked in the top<span> </span>20 in the Official World Golf Ranking. There were eight Nordic players in the field, the most of any year. Neither Phil Mickelson nor Tiger Woods played, which had not happened since the 1994 tournament. </p> <h3 data-mw-anchor=\"Criteria\" data-mw-wikitext=\"\">Criteria</h3> <p>Participation in the Masters Tournament is by invitation only, and the tournament has the smallest field of the major championships. Invitations are issued to all past winners, recent major champions, leading finishers in the previous year's majors, leading players from the PGA Tour season, winners of full-point regular-season tournaments on the PGA Tour during the previous "
+  },
+  {
+   "content": "Rory McIlroy won the 2026 Masters Tournament in Augusta, Georgia, for the second consecutive year. \n\nFINAL: Rory McIlroy",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

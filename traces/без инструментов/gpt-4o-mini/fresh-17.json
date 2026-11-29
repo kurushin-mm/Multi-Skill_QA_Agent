@@ -1,0 +1,32 @@
+{
+ "task": {
+  "id": "fresh-17",
+  "source": "fresh",
+  "question": "Who became the youngest driver to win the Monaco Grand Prix in June 2026?",
+  "answer": "Kimi Antonelli",
+  "evidence": "Converting pole position into a victory, Kimi Antonelli (Mercedes) became the youngest driver to win the Monaco Grand Prix and the youngest to achieve a Grand Slam. Lewis Hamilton (Ferrari) and Isack Hadjar (Red Bull) completed the podium, marking Hadjar's first podium of the season. The Grand Prix result was contested and faced several appeals, before the classification was finalised in September 2026.",
+  "page": "2026 Monaco Grand Prix",
+  "url": "https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix",
+  "sonnet_answer": "unknown",
+  "agent_answer": null,
+  "agent_ok": null
+ },
+ "answer": "I will search for the latest information regarding the youngest driver to win the Monaco Grand Prix in June 2026. Please hold on.",
+ "correct": false,
+ "cost": 0.005214064050001355,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Who became the youngest driver to win the Monaco Grand Prix in June 2026?"
+  },
+  {
+   "content": "I will search for the latest information regarding the youngest driver to win the Monaco Grand Prix in June 2026. Please hold on.",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

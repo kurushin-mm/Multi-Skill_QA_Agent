@@ -1,0 +1,53 @@
+{
+ "task": {
+  "id": "fresh-0",
+  "source": "fresh",
+  "question": "Who won the 2026 Evian Championship in July 2026 in Évian-les-Bains, France?",
+  "answer": "Ryu Hae-ran",
+  "evidence": "July 9–12: 2026 Evian Championship in Evian Resort Golf Club in Évian-les-Bains, France – Ryu Hae-ran",
+  "page": "2026 in sports",
+  "url": "https://en.wikipedia.org/wiki/2026_in_sports",
+  "sonnet_answer": "unknown — I don't have the result of the July 2026 Evian Championship; it's newer than my knowledge. The last edition I know is 2025, won by Grace Kim.",
+  "agent_answer": "Ryu Hae-ran",
+  "agent_ok": true
+ },
+ "answer": "Ryu Hae-ran won the 2026 Evian Championship in a playoff against Brooke Henderson. FINAL: Ryu Hae-ran",
+ "correct": true,
+ "cost": 0.019861573212001105,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Who won the 2026 Evian Championship in July 2026 in Évian-les-Bains, France?"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3AqGfQdscfyzJgFfYiUpnjDq",
+     "type": "function",
+     "function": {
+      "name": "web_search",
+      "arguments": "{\"query\":\"2026 Evian Championship winner\"}"
+     }
+    }
+   ],
+   "refusal": null,
+   "annotations": []
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3AqGfQdscfyzJgFfYiUpnjDq",
+   "content": "[2026 Evian Championship] <p class=\"mw-empty-elt\"> </p> <p>The <b>2026 Evian Championship</b> was played 9–12 July in France. It was the 32nd Evian Championship (the first 20 played as the <b>Evian Masters</b>), and the 13th as a major championship on the LPGA Tour. </p><p>Ryu Hae-ran won in a playoff with Brooke Henderson. It was Ryu's first Evain win and her second consecutive major win of the year. </p> <h2 data-mw-anchor=\"Field\" data-mw-wikitext=\"\">Field</h2> <p>The field for the tournament was set at 132, and most earned exemptions based on past performance on the Ladies European Tour, the LPGA Tour, or with a high ranking in the Women's World Golf Rankings. </p><p>1. Evian invitations (six) </p> <p>2. Top 50 from Women's World Golf Rankings </p> <ul><li><i>Chun In-gee (4,5), Yui Kawamoto, Kim Min-sol, and Angel Yin (8) did not play</i></li></ul> <p>3. Top player not already qualified from the Jabra Ladies Open de France </p> <ul><li>Helen Briem</li></ul> <p>4. Past Evian Championship winners </p> <p>5. Majors winners (last five years) </p> <p>6. LPGA tournament winners (since last Evian) </p> <ul><li><i>Yana Wilson did not play</i></li></ul> <p>7. LET Order of Merit (top seven from 2025, top seven from current year) </p> <p>8. Top 10 and ties previous year's Evian Championship </p> <p>9. Amateur winners </p> <ul><li>María José Marín (Augusta National Women's Amateur and Women's Amateur Latin America)</li> <li>Yang Yun-seo (Women's Amateur Asia-Pacific)</li> <li><i>Valentine Delon (The Women's Amateur Championship) did not play</i></li> <li><i>Megha Ganne (U.S. Women's Amateur) forfeited her exemption by turning professional</i></li></ul> <p>10. LPGA Tour CME Globe points list (if needed to fill the field to 132) </p> <ul><li><i>Thidapa Suwannapura did not play</i></li></ul> <h2 data-mw-anchor=\"Round_summaries\" data-mw-wikitext=\"\">Round summaries</h2> <h3 data-mw-anchor=\"First_round\" data-mw-wikitext=\"\">First round</h3> <p><i>Thursday, 9 July 2026</i> </p><p>Ak"
+  },
+  {
+   "content": "Ryu Hae-ran won the 2026 Evian Championship in a playoff against Brooke Henderson. FINAL: Ryu Hae-ran",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

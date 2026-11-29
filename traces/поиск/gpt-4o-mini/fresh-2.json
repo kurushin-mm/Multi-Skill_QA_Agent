@@ -1,0 +1,52 @@
+{
+ "task": {
+  "id": "fresh-2",
+  "source": "fresh",
+  "question": "Who won the 2026 PGA Championship in May 2026 at Aronimink Golf Club in Pennsylvania?",
+  "answer": "Aaron Rai",
+  "evidence": "May 14–17: 2026 PGA Championship at Aronimink Golf Club in Newtown Square, Pennsylvania – Aaron Rai",
+  "page": "2026 in sports",
+  "url": "https://en.wikipedia.org/wiki/2026_in_sports",
+  "sonnet_answer": "unknown",
+  "agent_answer": "Aaron Rai.",
+  "agent_ok": true
+ },
+ "answer": "Aaron Rai won the 2026 PGA Championship held at Aronimink Golf Club in Pennsylvania. FINAL: Aaron Rai",
+ "correct": true,
+ "cost": 0.01809681307199895,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для вопросов о фактах короткая фраза.Для свежих фактов используй web_search для поиска статьи и page_find для поиска информации внутри неё. "
+  },
+  {
+   "role": "user",
+   "content": "Who won the 2026 PGA Championship in May 2026 at Aronimink Golf Club in Pennsylvania?"
+  },
+  {
+   "content": null,
+   "refusal": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"2026 PGA Championship winner\"}",
+      "name": "web_search"
+     },
+     "id": "call_05K0mHjCKFuRLpzdnLqEs5e9",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_05K0mHjCKFuRLpzdnLqEs5e9",
+   "content": "[2026 PGA Championship] <p class=\"mw-empty-elt\"> </p> <p>The <b>2026 PGA Championship</b> was the 108th edition of the PGA Championship, the second of the four men's major golf championships held in 2026. The tournament took place on May 14–17 at Aronimink Golf Club in Newtown Square, Pennsylvania, a suburb west of Philadelphia. </p><p>Aaron Rai won the golf tournament and his first career major championship, winning by three strokes over runners-up Jon Rahm and Alex Smalley. Rai became the second player of Indian heritage to win a men's major championship, after Vijay Singh, and the first from England to win the PGA Championship since Jim Barnes, who won the first two editions in 1916 and 1919. Rai became only the eighth player to win a major with a lower score in each round. </p><p><br/> </p> <h2 data-mw-anchor=\"Venue\" data-mw-wikitext=\"\">Venue</h2> <p>This is the second time the PGA Championship was played at Aronimink, which also hosted in 1962. The club has also hosted other prominent golf championships including the 1977 U.S. Amateur, the 2020 Women's PGA Championship, the 2003 Senior PGA Championship, the 2010 and 2011 AT&amp;T National and the 2018 BMW Championship. </p> <h3 data-mw-anchor=\"Course_yardage\" data-mw-wikitext=\"\">Course yardage</h3> <p>Previous course lengths for major championships </p> <ul><li>7,045 yards (6,442 m) – par 70, 1962 PGA Championship</li></ul> <h2 data-mw-anchor=\"Field\" data-mw-wikitext=\"\">Field</h2> <h2 data-mw-anchor=\"Round_summaries\" data-mw-wikitext=\"\">Round summaries</h2> <h3 data-mw-anchor=\"First_round\" data-mw-wikitext=\"\">First round</h3> <p><i>Thursday, May 14, 2026</i> </p><p>Seven players posted first rounds of 67, three under par, to share the lead at the end of the first day: Scottie Scheffler, Min Woo Lee, Martin Kaymer, Alex Smalley, Aldrich Potgieter, Stephan Jäger and Ryo Hisatsune. The seven-way tie was the most shared leaders at the PGA Championship since 1969, which had nine leaders at the same stage. Among all "
+  },
+  {
+   "content": "Aaron Rai won the 2026 PGA Championship held at Aronimink Golf Club in Pennsylvania. FINAL: Aaron Rai",
+   "refusal": null,
+   "role": "assistant"
+  }
+ ]
+}

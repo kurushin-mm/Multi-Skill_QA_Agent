@@ -1,0 +1,121 @@
+config,model,id,source,correct,steps,tool_calls,cost,seconds,answer,gold
+без инструментов,claude-sonnet-4.6,fresh-0,fresh,False,1,0,0.34942250772000083,6.0,I don't have that information; the most recent Evian Champio,Ryu Hae-ran
+без инструментов,claude-sonnet-4.6,fresh-1,fresh,False,1,0,0.1652457221999999,6.4,I don't have that information.,Stewart Cink
+без инструментов,claude-sonnet-4.6,fresh-2,fresh,False,1,0,0.3243950002799991,3.0,I don't know: the 2026 PGA Championship falls beyond my know,Aaron Rai
+без инструментов,claude-sonnet-4.6,fresh-3,fresh,False,1,0,0.1700587044000006,4.6,I don't know — that tournament is beyond my knowledge.,Ryan Fox
+без инструментов,claude-sonnet-4.6,fresh-4,fresh,False,1,0,0.30257614763999996,4.5,I don't know — the 2026 Women's British Open is beyond my kn,Shiho Kuwaki
+без инструментов,claude-sonnet-4.6,fresh-5,fresh,False,1,0,0.2964797035199993,3.8,I don't know — that result is beyond what I have information,Stewart Cink
+без инструментов,claude-sonnet-4.6,fresh-6,fresh,False,1,0,0.3250367312399991,5.4,I don't have that information — the July 2026 result is past,Zach Johnson
+без инструментов,claude-sonnet-4.6,fresh-7,fresh,False,1,0,0.3628988578799994,4.6,I don't know — that event is beyond what I can confirm.,Padania
+без инструментов,claude-sonnet-4.6,fresh-8,fresh,False,1,0,0.29006239391999955,3.5,I don't know — the 2026 U.S. Open result is beyond what I kn,Wyndham Clark
+без инструментов,claude-sonnet-4.6,fresh-9,fresh,False,1,0,0.32920798247999983,5.2,I don't have the result — that tournament falls after the po,Nelly Korda
+без инструментов,claude-sonnet-4.6,fresh-10,fresh,False,1,0,0.4302806086800004,5.7,I don't know — the 2026 winner is beyond my knowledge.,Ryu Hae-ran
+без инструментов,claude-sonnet-4.6,fresh-11,fresh,False,1,0,0.3843968450399995,4.3,I don't have that information — the May 2026 tournament is b,Hans Niemann
+без инструментов,claude-sonnet-4.6,fresh-12,fresh,True,1,0,0.2910249903600004,3.2,I don't have the 2026 Masters result; the latest I know is R,Rory McIlroy
+без инструментов,claude-sonnet-4.6,fresh-13,fresh,False,1,0,0.1902732296400007,10.8,I don't have that information.,Jerry Kelly
+без инструментов,claude-sonnet-4.6,fresh-14,fresh,False,1,0,0.20920429296000087,9.8,Нет данных — событие вне моих знаний.,Alireza Firouzja
+без инструментов,claude-sonnet-4.6,fresh-15,fresh,False,1,0,0.38503857599999947,3.5,I don't know — the July 2026 U.S. Senior Open at Scioto is p,Pádraig Harrington
+без инструментов,claude-sonnet-4.6,fresh-16,fresh,False,1,0,0.44054830404,6.1,I don't have information about that event.,Dina Levačić
+без инструментов,claude-sonnet-4.6,fresh-17,fresh,False,1,0,0.46012109832000014,6.2,I don't know — the 2026 Monaco GP is beyond my knowledge; Le,Kimi Antonelli
+без инструментов,claude-sonnet-4.6,fresh-18,fresh,False,1,0,0.27786950568,3.9,I don't know; that event is beyond my information.,Frederik Svane
+без инструментов,claude-sonnet-4.6,fresh-19,fresh,False,1,0,0.24417863028000042,8.0,No such trophy is known to me; I have no information from 20,Montreal Carabins
+без инструментов,claude-sonnet-4.6,fresh-20,fresh,False,1,0,0.24417863028000042,6.0,I don't know — that game is beyond my knowledge.,Atlanta Braves
+без инструментов,claude-sonnet-4.6,fresh-21,fresh,False,1,0,0.42675108839999965,4.1,I don't know — the May 2026 Gagarin Cup final is beyond what,Lokomotiv Yaroslavl
+без инструментов,claude-sonnet-4.6,fresh-22,fresh,False,1,0,0.3757334770800007,6.0,"Minnesota Frost (2025 Walter Cup, defeating Ottawa Charge 3–",Montreal Victoire
+без инструментов,claude-sonnet-4.6,fresh-23,fresh,False,1,0,0.3243950002799991,5.4,Not known — the March 2026 University Cup is past my knowled,UQTR Patriotes
+без инструментов,claude-sonnet-4.6,fresh-24,fresh,False,1,0,0.4537037887200004,7.3,I don't have the March 2026 result — Wisconsin would fit the,Wisconsin Badgers
+без инструментов,claude-sonnet-4.6,fresh-25,fresh,False,1,0,0.3064265334000016,4.6,I don't know — the May 2026 OHL champion is beyond my knowle,Kitchener Rangers
+без инструментов,claude-sonnet-4.6,fresh-26,fresh,False,1,0,0.3385130813999986,6.7,I don't have that information; the most recent winner I know,Everett Silvertips
+без инструментов,claude-sonnet-4.6,fresh-27,fresh,False,1,0,0.29198758680000125,4.5,I don't know — that event is beyond my knowledge.,Vincent Keymer
+без инструментов,claude-sonnet-4.6,fresh-28,fresh,True,1,0,0.25669238400000083,12.7,Navegantes del Magallanes (Venezuela) won the 2026 Serie de ,Navegantes del Magallanes
+без инструментов,claude-sonnet-4.6,fresh-29,fresh,False,1,0,0.2339109349200008,5.8,I don't have the 2026 result; Angel Yin won the 2025 Chevron,Nelly Korda
+без инструментов,claude-sonnet-4.6,fresh-30,fresh,False,1,0,0.4026861773999997,9.2,I don't know — that event is past my knowledge cutoff.,Venezuela
+без инструментов,claude-sonnet-4.6,fresh-31,fresh,False,1,0,0.3250367312400009,3.0,I don't know — the March 2026 Baseball Champions League Amer,Kane County Cougars
+без инструментов,claude-sonnet-4.6,fresh-32,fresh,False,1,0,0.37027876391999826,4.4,Не знаю — результат финала Кубка Колдера 2026 года вне моих ,Toronto Marlies
+без инструментов,claude-sonnet-4.6,fresh-33,fresh,False,1,0,0.2602219042800016,3.7,I don't have that information; Moncton Wildcats won in 2025.,Chicoutimi Saguenéens
+без инструментов,claude-sonnet-4.6,fresh-34,fresh,False,1,0,0.3478181803200009,5.0,I don't know; my knowledge stops before the 2026 Kelly Cup.,Florida Everblades
+без инструментов,claude-sonnet-4.6,fresh-35,fresh,False,1,0,0.24129084096000142,4.6,I don't know — that result is beyond what I have information,Evansville Thunderbolts
+без инструментов,claude-sonnet-4.6,fresh-36,fresh,False,1,0,0.3057848024400016,3.1,I don't know — that result is beyond my knowledge; the last ,Kitchener Rangers
+без инструментов,claude-sonnet-4.6,fresh-37,fresh,True,1,0,0.2935919142000003,13.5,2026 CONCACAF U-20 Championship,2026 CONCACAF U-20 Championship
+без инструментов,claude-sonnet-4.6,fresh-38,fresh,False,1,0,0.4052531012399996,7.4,I don't have information on that event.,RAF 05
+без инструментов,claude-sonnet-4.6,fresh-39,fresh,False,1,0,0.31316470847999867,4.8,I don't know — the September 2026 U-18 Asian Baseball Champi,South Korea
+без инструментов,gpt-4o-mini,fresh-0,fresh,False,1,0,0.005534929530000454,7.9,не известно.,Ryu Hae-ran
+без инструментов,gpt-4o-mini,fresh-1,fresh,False,1,0,0.004395857075998322,7.2,Нет данных.,Stewart Cink
+без инструментов,gpt-4o-mini,fresh-2,fresh,False,1,0,0.0047969389259989725,8.2,I'm unable to look up real-time information or events that o,Aaron Rai
+без инструментов,gpt-4o-mini,fresh-3,fresh,False,1,0,0.004026861774001134,6.6,N/A,Ryan Fox
+без инструментов,gpt-4o-mini,fresh-4,fresh,False,1,0,0.004973414940000254,7.6,Информация недоступна.,Shiho Kuwaki
+без инструментов,gpt-4o-mini,fresh-5,fresh,False,1,0,0.004941328392000344,6.9,информация недоступна.,Stewart Cink
+без инструментов,gpt-4o-mini,fresh-6,fresh,False,1,0,0.0062568768600002045,7.7,"Я не могу предоставить информацию о турнире, который произош",Zach Johnson
+без инструментов,gpt-4o-mini,fresh-7,fresh,False,1,0,0.004893198569998702,7.0,I will search for the most recent information about the 2026,Padania
+без инструментов,gpt-4o-mini,fresh-8,fresh,False,1,0,0.005294280419999353,6.6,"К сожалению, у меня нет информации о победителе Открытого че",Wyndham Clark
+без инструментов,gpt-4o-mini,fresh-9,fresh,False,1,0,0.004540246541999693,7.6,Event not yet held.,Nelly Korda
+без инструментов,gpt-4o-mini,fresh-10,fresh,False,1,0,0.004331683979998502,7.2,Неизвестно.,Ryu Hae-ran
+без инструментов,gpt-4o-mini,fresh-11,fresh,False,1,0,0.005406583338000814,14.1,I currently don't have access to real-time information or ev,Hans Niemann
+без инструментов,gpt-4o-mini,fresh-12,fresh,False,1,0,0.004074991595999222,8.0,неизвестно.,Rory McIlroy
+без инструментов,gpt-4o-mini,fresh-13,fresh,False,1,0,0.004395857075998322,6.7,I'm unable to provide real-time updates or current events th,Jerry Kelly
+без инструментов,gpt-4o-mini,fresh-14,fresh,False,1,0,0.006369179778001666,7.1,Я не имею информации о событиях после сентября 2021 года. Чт,Alireza Firouzja
+без инструментов,gpt-4o-mini,fresh-15,fresh,False,1,0,0.006160617216000475,7.4,"Дайте мне несколько секунд, чтобы найти актуальную информаци",Pádraig Harrington
+без инструментов,gpt-4o-mini,fresh-16,fresh,False,1,0,0.006978824189999955,16.4,Information not available.,Dina Levačić
+без инструментов,gpt-4o-mini,fresh-17,fresh,False,1,0,0.005214064050001355,6.7,I will search for the latest information regarding the young,Kimi Antonelli
+без инструментов,gpt-4o-mini,fresh-18,fresh,False,1,0,0.004395857075998322,6.8,Неизвестно.,Frederik Svane
+без инструментов,gpt-4o-mini,fresh-19,fresh,False,1,0,0.005165934227999713,8.5,I'll look up the information regarding the Golden Path Troph,Montreal Carabins
+без инструментов,gpt-4o-mini,fresh-20,fresh,False,1,0,0.0048290254739988825,8.6,I currently don't have access to information about events af,Atlanta Braves
+без инструментов,gpt-4o-mini,fresh-21,fresh,False,1,0,0.005454713159998903,8.1,I'll search for the latest information regarding the Gagarin,Lokomotiv Yaroslavl
+без инструментов,gpt-4o-mini,fresh-22,fresh,False,1,0,0.004989458213998432,13.0,Seattle Surge,Montreal Victoire
+без инструментов,gpt-4o-mini,fresh-23,fresh,False,1,0,0.004572333089999603,8.3,I will look up the information about the University Cup titl,UQTR Patriotes
+без инструментов,gpt-4o-mini,fresh-24,fresh,False,1,0,0.004909241844000434,6.4,Minnesota Duluth Bulldogs.,Wisconsin Badgers
+без инструментов,gpt-4o-mini,fresh-25,fresh,False,1,0,0.006048314297999013,7.5,I will look up the information about the J. Ross Robertson C,Kitchener Rangers
+без инструментов,gpt-4o-mini,fresh-26,fresh,False,1,0,0.004668592733999333,7.8,I need to look up the latest information regarding the Ed Ch,Everett Silvertips
+без инструментов,gpt-4o-mini,fresh-27,fresh,False,1,0,0.004925285117998612,8.1,I'll look that up for you.,Vincent Keymer
+без инструментов,gpt-4o-mini,fresh-28,fresh,False,1,0,0.006208747037998563,14.0,I currently do not have access to real-time information for ,Navegantes del Magallanes
+без инструментов,gpt-4o-mini,fresh-29,fresh,False,1,0,0.006305006681998293,8.2,I'll check the latest information about the 2026 Chevron Cha,Nelly Korda
+без инструментов,gpt-4o-mini,fresh-30,fresh,False,1,0,0.006096444120000655,8.5,Unknown (future event),Venezuela
+без инструментов,gpt-4o-mini,fresh-31,fresh,False,1,0,0.0052782371460011746,7.8,I currently don't have access to data from after my last kno,Kane County Cougars
+без инструментов,gpt-4o-mini,fresh-32,fresh,False,1,0,0.004460030172001694,6.9,I currently don't have access to real-time data or future ev,Toronto Marlies
+без инструментов,gpt-4o-mini,fresh-33,fresh,False,1,0,0.005823708461999644,7.9,I don't have access to real-time data or events beyond my kn,Chicoutimi Saguenéens
+без инструментов,gpt-4o-mini,fresh-34,fresh,False,1,0,0.004893198569998702,8.2,I can't find information about events that occurred after my,Florida Everblades
+без инструментов,gpt-4o-mini,fresh-35,fresh,False,1,0,0.0053103236940010845,8.5,I will search for the latest information regarding the Presi,Evansville Thunderbolts
+без инструментов,gpt-4o-mini,fresh-36,fresh,False,1,0,0.006786304902000495,6.3,"[Information not found or date invalid, unable to retrieve d",Kitchener Rangers
+без инструментов,gpt-4o-mini,fresh-37,fresh,False,1,0,0.005903924832001195,12.9,FIFA World Cup 2026,2026 CONCACAF U-20 Championship
+без инструментов,gpt-4o-mini,fresh-38,fresh,False,1,0,0.004363770527998412,11.8,No information found.,RAF 05
+без инструментов,gpt-4o-mini,fresh-39,fresh,False,1,0,0.006561699066001125,7.0,Not available.,South Korea
+поиск,gpt-4o-mini,fresh-0,fresh,True,2,1,0.019861573212001105,27.5,Ryu Hae-ran,Ryu Hae-ran
+поиск,gpt-4o-mini,fresh-1,fresh,False,4,3,0.05557390113600036,30.9,Unknown,Stewart Cink
+поиск,gpt-4o-mini,fresh-2,fresh,True,2,1,0.01809681307199895,20.6,Aaron Rai,Aaron Rai
+поиск,gpt-4o-mini,fresh-3,fresh,True,2,1,0.017743861043999942,14.6,Ryan Fox,Ryan Fox
+поиск,gpt-4o-mini,fresh-4,fresh,True,2,1,0.019620924102000004,15.2,Shiho Kuwaki,Shiho Kuwaki
+поиск,gpt-4o-mini,fresh-5,fresh,False,2,1,0.01670104823399754,15.1,Unknown,Stewart Cink
+поиск,gpt-4o-mini,fresh-6,fresh,False,9,7,0.24279088707899632,87.8,Неизвестно.,Zach Johnson
+поиск,gpt-4o-mini,fresh-7,fresh,False,3,2,0.04344518599199887,23.8,The tournament has not yet occurred.,Padania
+поиск,gpt-4o-mini,fresh-8,fresh,True,2,1,0.019508621184002095,20.5,Wyndham Clark,Wyndham Clark
+поиск,gpt-4o-mini,fresh-9,fresh,True,2,1,0.018995236415999983,20.3,Nelly Korda,Nelly Korda
+поиск,gpt-4o-mini,fresh-10,fresh,True,3,2,0.04203337787999928,24.5,Ryu Hae-ran,Ryu Hae-ran
+поиск,gpt-4o-mini,fresh-11,fresh,False,9,7,0.25829671140000343,87.0,Неизвестно.,Hans Niemann
+поиск,gpt-4o-mini,fresh-12,fresh,True,2,1,0.01759947157799857,20.0,Rory McIlroy,Rory McIlroy
+поиск,gpt-4o-mini,fresh-13,fresh,False,6,5,0.11486984183999382,58.5,Unknown,Jerry Kelly
+поиск,gpt-4o-mini,fresh-14,fresh,True,2,1,0.01920379897799762,17.3,Alireza Firouzja,Alireza Firouzja
+поиск,gpt-4o-mini,fresh-15,fresh,False,3,2,0.03855198742200017,24.3,Unknown,Pádraig Harrington
+поиск,gpt-4o-mini,fresh-16,fresh,False,8,7,0.18498697085700044,77.8,Unknown,Dina Levačić
+поиск,gpt-4o-mini,fresh-17,fresh,True,2,1,0.018112856346000683,15.2,Kimi Antonelli,Kimi Antonelli
+поиск,gpt-4o-mini,fresh-18,fresh,False,2,1,0.019235885526001084,15.4,Information not available.,Frederik Svane
+поиск,gpt-4o-mini,fresh-19,fresh,False,4,3,0.06571325030399677,32.9,Information not available.,Montreal Carabins
+поиск,gpt-4o-mini,fresh-20,fresh,True,3,2,0.036963703295999295,24.6,Atlanta Braves,Atlanta Braves
+поиск,gpt-4o-mini,fresh-21,fresh,False,3,2,0.03985149261600185,25.6,Unknown,Lokomotiv Yaroslavl
+поиск,gpt-4o-mini,fresh-22,fresh,True,2,1,0.017743861043999942,16.6,Montreal Victoire,Montreal Victoire
+поиск,gpt-4o-mini,fresh-23,fresh,True,6,5,0.10536420199499474,70.1,UQTR Patriotes,UQTR Patriotes
+поиск,gpt-4o-mini,fresh-24,fresh,False,4,3,0.06702879877200019,34.7,Unknown,Wisconsin Badgers
+поиск,gpt-4o-mini,fresh-25,fresh,False,6,5,0.10554869964600044,50.2,Information not available.,Kitchener Rangers
+поиск,gpt-4o-mini,fresh-26,fresh,True,2,1,0.017102130084001743,15.5,Everett Silvertips,Everett Silvertips
+поиск,gpt-4o-mini,fresh-27,fresh,True,2,1,0.019620924102000004,13.8,Vincent Keymer,Vincent Keymer
+поиск,gpt-4o-mini,fresh-28,fresh,False,6,5,0.10360746349199701,57.7,Ongoing,Navegantes del Magallanes
+поиск,gpt-4o-mini,fresh-29,fresh,True,2,1,0.017583428304000392,14.6,Nelly Korda,Nelly Korda
+поиск,gpt-4o-mini,fresh-30,fresh,False,9,7,0.22841611357500113,89.6,информация недоступна.,Venezuela
+поиск,gpt-4o-mini,fresh-31,fresh,False,9,7,0.2348093582639983,77.6,информация недоступна.,Kane County Cougars
+поиск,gpt-4o-mini,fresh-32,fresh,True,2,1,0.0165727020419979,16.6,Toronto Marlies,Toronto Marlies
+поиск,gpt-4o-mini,fresh-33,fresh,False,9,7,0.27786148404300093,82.9,Неизвестно.,Chicoutimi Saguenéens
+поиск,gpt-4o-mini,fresh-34,fresh,True,4,3,0.06365971123199543,37.1,Florida Everblades,Florida Everblades
+поиск,gpt-4o-mini,fresh-35,fresh,False,5,4,0.09305098920000177,53.7,No information available.,Evansville Thunderbolts
+поиск,gpt-4o-mini,fresh-36,fresh,True,2,1,0.018786673853998792,22.1,Kitchener Rangers,Kitchener Rangers
+поиск,gpt-4o-mini,fresh-37,fresh,False,2,1,0.020070135774002296,24.3,2026 CONCACAF Under-20 Championship,2026 CONCACAF U-20 Championship
+поиск,gpt-4o-mini,fresh-38,fresh,False,4,3,0.05765952675599806,38.4,UFC 324,RAF 05
+поиск,gpt-4o-mini,fresh-39,fresh,False,4,3,0.06619454852399898,43.3,Information not available.,South Korea
